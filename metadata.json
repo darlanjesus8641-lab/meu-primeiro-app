@@ -1,0 +1,7 @@
+{
+  "name": "Generations Style",
+  "description": "A high-end fashion discovery app exploring trends across generations, powered by Gemini for AI-driven style transformation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
